@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1f2933;
+  padding: 12px 20px;
+  color: white;
+}
+
+.logo {
+  margin: 0;
+}
+
+.links a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+/* PAGE */
+.page {
+  padding: 25px;
+}
+
+/* PRODUCTS */
+.product-list li {
+  margin: 8px 0;
+}
+
+.sub-link {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* FORM */
+.form input,
+.form textarea {
+  width: 300px;
+  padding: 8px;
+  margin-top: 10px;
+  display: block;
+}
+
+.form button {
+  margin-top: 15px;
+  padding: 8px 14px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+/* REVIEWS */
+.reviews {
+  margin-top: 15px;
+  padding: 10px;
+  background: #e5e7eb;
+}
